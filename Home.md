@@ -33,3 +33,6 @@ Setting up and working with our APIs; a basic format of what you data should dis
 
 ## Milestone 2: Beginning of Nov.
 Accomplishing a bulk of the users stories we've created. Having the ability of a persistence database and social logins for our users.
+
+## Milestone 3: Due end of Nov.
+Putting together the final touches on our project. Testing the code and API's to ensure proper functionality.
