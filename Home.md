@@ -24,3 +24,6 @@ We hope to build a real time event finder. We plan to use a Google login, for ou
 We want to build a single platform to allow people to find events nearest them. 
 
 ## Technologies: 
+
+## Dependencies & Risks:
+We using various apis and if something were to happen to one api, it could potentially mess up our web application.
