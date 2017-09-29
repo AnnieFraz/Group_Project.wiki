@@ -1,5 +1,5 @@
 # Name: Project Event Finder
-## Team: 
+## Team: Group 18
 1. Anna Rasburn
 * arasburn@csumb.edu
 * Github: Anniefraz
@@ -17,4 +17,10 @@
 * Github: Nick177
 * Slack: nrosas
 
-## Deliverables: We hope to build a real time event finder. We plan to use a Google login, for our users to be able to login into our web application. It will allow the users to locate events nearest to them by using GPS or zip code.
+## Deliverables: 
+We hope to build a real time event finder. We plan to use a Google login, for our users to be able to login into our web application. It will allow the users to locate events nearest to them by using GPS or zip code.
+
+## Motivation: 
+We want to build a single platform to allow people to find events nearest them. 
+
+## Technologies: 
