@@ -1,5 +1,6 @@
 # Name: Project Event Finder
-## Team: Anna Rasburn
+## Team: 
+Anna Rasburn
 * arasburn@csumb.edu
 * Github: Anniefraz
 * Slack: Anna
