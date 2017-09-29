@@ -17,4 +17,4 @@
 * Github: Nick177
 * Slack: nrosas
 
-## We hope to build a real time event finder. We plan to use a Google login, for our users to be able to login into our web application. 
+## Deliverables: We hope to build a real time event finder. We plan to use a Google login, for our users to be able to login into our web application. It will allow the users to locate events nearest to them by using GPS or zip code.
