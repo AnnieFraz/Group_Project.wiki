@@ -16,3 +16,5 @@
 * nrosas@csumb.edu
 * Github: Nick177
 * Slack: nrosas
+
+##We hope to build a real time event finder. We plan to use a Google login, for our users to be able to login into our web application. 
