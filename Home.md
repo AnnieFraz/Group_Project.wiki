@@ -26,4 +26,4 @@ We want to build a single platform to allow people to find events nearest them.
 ## Technologies: 
 
 ## Dependencies & Risks:
-We using various apis and if something were to happen to one api, it could potentially mess up our web application.
+We using various apis and if something were to happen to one api, it could potentially mess up our web application. We will have a hard dependency on Heroku since we will be deploying our web application to their platform.
