@@ -24,7 +24,7 @@ We hope to build a real time event finder. We plan to use a Google login, for ou
 We want to build a single platform to allow people to find events nearest them. 
 
 ## Technologies: 
-![](<a href="http://s1339.photobucket.com/user/tb831/media/CST438%20Project%20Diagram_zpshkx6599t.png.html" target="_blank"><img src="http://i1339.photobucket.com/albums/o701/tb831/CST438%20Project%20Diagram_zpshkx6599t.png" border="0" alt=" photo CST438 Project Diagram_zpshkx6599t.png"></a>)
+<a href="http://s1339.photobucket.com/user/tb831/media/CST438%20Project%20Diagram_zpshkx6599t.png.html" target="_blank"><img src="http://i1339.photobucket.com/albums/o701/tb831/CST438%20Project%20Diagram_zpshkx6599t.png" border="0" alt=" photo CST438 Project Diagram_zpshkx6599t.png"></a>
 
 ## Dependencies & Risks:
 We using various apis and if something were to happen to one api, it could potentially mess up our web application. We will have a hard dependency on Heroku since we will be deploying our web application to their platform.
