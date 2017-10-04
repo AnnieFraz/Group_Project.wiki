@@ -29,11 +29,11 @@ We want to build a single platform to allow people to find events nearest them.
 ## Dependencies & Risks:
 We using various apis and if something were to happen to one api, it could potentially mess up our web application. We will have a hard dependency on Heroku since we will be deploying our web application to their platform.
 
-## Milestone 1: Middle of Oct.
+## Milestone 1: Middle of October.
 Setting up and working with our APIs; a basic format of what you data should display.
 
-## Milestone 2: Beginning of Nov.
+## Milestone 2: Beginning of November.
 Accomplishing a bulk of the users stories we've created. Having the ability of a persistence database and social logins for our users.
 
-## Milestone 3: Due end of Nov.
+## Milestone 3: Due end of November.
 Putting together the final touches on our project. Testing the code and API's to ensure proper functionality.
