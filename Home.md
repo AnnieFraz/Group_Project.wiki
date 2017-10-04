@@ -1,4 +1,5 @@
-<a href="http://s1339.photobucket.com/user/tb831/media/Logo_zpsytvixxoj.png.html" target="_blank"><img src="http://i1339.photobucket.com/albums/o701/tb831/Logo_zpsytvixxoj.png" border="0" alt=" photo Logo_zpsytvixxoj.png"></a># Name: Project Event Finder
+<a href="http://s1339.photobucket.com/user/tb831/media/Logo_zpsytvixxoj.png.html" target="_blank"><img src="http://i1339.photobucket.com/albums/o701/tb831/Logo_zpsytvixxoj.png" border="0" alt=" photo Logo_zpsytvixxoj.png"></a>
+# Name: Project Event Finder
 ## Team: Group 18
 1. Anna Rasburn
 * Email: arasburn@csumb.edu
