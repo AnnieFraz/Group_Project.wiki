@@ -27,4 +27,5 @@
 <h3>Facebook  OAuth UML Diagram</h3>
 <img src="https://preview.ibb.co/nFPFRR/Facebook_OAuth_UML_Diagram.png" alt="Facebook_OAuth_UML_Diagram" border="0">
 
-
+<h3>Use Case for Creating an Event</h3>
+<img src="https://image.ibb.co/mSQYD6/Event_UML.png">
