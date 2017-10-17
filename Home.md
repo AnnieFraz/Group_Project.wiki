@@ -1,23 +1,30 @@
 <img src="https://image.ibb.co/kwZbY6/Logo.png" alt="Logo" border="0" />
-Name: Project Event Finder
-## Team: Group 18
+<h1>Name: Project Event Finder</h1>
+<h2>Team: Group 18</h2>
 1. Anna Rasburn
-* Email: arasburn@csumb.edu
-* Github: Anniefraz
-* Slack: Anna
+<ul>
+<li> Email: arasburn@csumb.edu </li>
+<li> Github: Anniefraz </li>
+<li> Slack: anna </li>
+</ul>
 2. Alejandro Ruvalcaba
-* Email: aruvalcaba@csumb.edu
-* Github: Aruva4031
-* Slack: Aruvalcaba
+<ul>
+<li> Email: aruvalcaba@csumb.edu </li>
+<li> Github: Aruva4031 </li>
+<li> Slack: Aruvalcaba </li>
+</ul>
 3. Andrew Sanchez
-* Email: ansanchez@csumb.edu
-* Github: tb831
-* Slack: tb831
+<ul>
+<li> Email: ansanchez@csumb.edu</li>
+<li> Github: tb831 </li>
+<li> Slack: tb831 </li>
+</ul>
 4. Nicholas 
-* Email: nrosas@csumb.edu
-* Github: Nick177
-* Slack: nrosas
-
+<ul>
+<li> Email: nrosas@csumb.edu </li>
+<li> Github: Nick177 </li>
+<li> Slack: nrosas </li>
+</ul>
 ## Deliverables: 
 We hope to build a real time event finder. We plan to use a Google login, for our users to be able to login into our web application. It will allow the users to locate events nearest to them by using GPS or zip code.
 
