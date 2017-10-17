@@ -34,3 +34,10 @@
 
 <h3>Use Case for Creating an Event</h3>
 <img src="https://image.ibb.co/mSQYD6/Event_UML.png">
+<p>by Andrew Sanchez</p>
+
+<h3>Use Case for Checking Notifications</h3>
+<img src="https://image.ibb.co/nJiBY6/Notifications_UML.png"/>
+<p>by Andrew Sanchez</p>
+
+
