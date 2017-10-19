@@ -29,3 +29,11 @@
 <h2>Create Event</h2>
 <img src="https://preview.ibb.co/mN345m/Create_Event_Wireframe.png" alt="Create_Event_Wireframe" border="0">
 <p>by Nicholas Rosas</p>
+
+<h2>Event Filters </h2>
+<a href="https://ibb.co/isZsam"><img src="https://preview.ibb.co/m5Tw1R/filters.png" alt="filters" border="0"></a>
+<p>by Alejandro Ruvalcaba </p>
+
+<h2>Event Info </h2>
+<a href="https://ibb.co/kxUEo6"><img src="https://preview.ibb.co/bTEfT6/event.png" alt="event" border="0"></a>
+<p>by Alejandro Ruvalcaba </p>
