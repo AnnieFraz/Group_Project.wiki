@@ -37,4 +37,6 @@
 <img src="https://image.ibb.co/nJiBY6/Notifications_UML.png"/>
 <p>by Andrew Sanchez</p>
 
+<a href="https://ibb.co/dRtM1R"><img src="https://preview.ibb.co/mtQC86/userInfo.png" alt="userInfo" border="0"></a>
 
+<a href="https://ibb.co/nP5Uo6"><img src="https://preview.ibb.co/jwkUo6/event.png" alt="event" border="0"></a>
