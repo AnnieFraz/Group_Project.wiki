@@ -12,3 +12,5 @@
 <p>by Anna Rasburn</p>
 <p>This wireframe depicts what the user's profile page shall display. As seen above, the page has an image, date of birthday and location. There are also buttons that lead to other pages for the user to update information as well as delete the profile or logout from it. </p>
 
+<h2>Notifications Page</h2>
+<img src="https://image.ibb.co/cnUSQm/Notifications.png">
