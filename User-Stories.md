@@ -44,13 +44,13 @@
 <li>User will then be taken to the corresponding website that sells tickets to that event</li>
 </ul>
 
-<h2>User Story #6) As a user, I should be able to search event by event types.</h2>
+<h2>User Story #6) As a user, I should be able to look through multiple pages of results.</h2>
 <ul>
-<li>A input text window should be available to enter in a event type</li>
-<li>This information should search for events of this type </li>
-<li>Events displayed should be closely related to the user’s inputted keywords</li>
-<li>If no events are found, I should be informed of no events found </li>
-<li>I should be able to use event type suggestions</li>
+<li>After the user searches they should see at the bottom a searching bar</li>
+<li>The user should be able to click on next to go to the next page of results</li>
+<li>New events should be displayed on the new page</li>
+<li>The user should be able to click on previous to get the previous page of results</li>
+<li>The previous page of events should be loaded for the user to see</li>
 </ul>
 
 <h2>User Story #7) As a user I should be able to sort events.</h2>
