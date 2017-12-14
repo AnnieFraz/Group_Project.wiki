@@ -18,12 +18,12 @@
 <li>I should be able to look up different zip codes for different areas and get the same effect</li>
 </ul>
 
-<h2>User Story #3) As a user, events should be events happening the date I go onto the application and I should be able to look up events on different dates.</h2>
+<h2>User Story #3) As a user, events should be able to be filtered,, and I should be able to look up events on different with different keywords.</h2>
 <ul>
 <li>The application should take the date that my laptop is in to find events for the area I entered</li>
-<li> There should also be an option to choose a date to look up events.</li>
-<li>Should be able to select the date from a calender</li>
-<li>The application should accommodate time zones and if the laptop is in a different location to the searched environment</li>
+<li> There should also be an option to search by keyword.</li>
+<li>Should be able to enter a keyword in search bar</li>
+<li>The application should be able to display the events with the keyword inputed</li>
 <li>I should be able to look up events upto a month in advance</li>
 </ul>
 
