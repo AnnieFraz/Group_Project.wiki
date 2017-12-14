@@ -80,11 +80,11 @@
 <li> User should then be directed to the main page of the website</li>
 </ul>
 
-<h2>User Story #10) As a user I should be able to add/create events.</h2>
+<h2>User Story #10) As a user I should be able to delete saved events from my saved events page</h2>
 <ul>
-<li> A “create event” button should be available for the user to use</li>
-<li>  This button should take the user to a new page with inputs for the user to fill</li>
-<li> User should be able to input basic event data along with additional event info</li>
-<li>  The user should be able to invite people to the event</li>
-<li> The user should be able to hit the create button at the bottom of the screen to create the event</li>
+<li> A user profile should be available in the navigation bar</li>
+<li>  This button should take the user to a new page with the users saved events and profile information</li>
+<li> User should be able to click a delete button next to the events</li>
+<li>  After the user clicks delete the page asks for confirmation</li>
+<li> The page is then reloaded with the event deleted from their saved events</li>
 </ul>
