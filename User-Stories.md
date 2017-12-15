@@ -44,13 +44,13 @@
 <li>User will then be taken to the corresponding website that sells tickets to that event</li>
 </ul>
 
-<h2>User Story #6) As a user, I should be able to look through multiple pages of results.</h2>
+<h2>User Story #6) As a user, I should be able to set an amount of displayed events</h2>
 <ul>
-<li>After the user searches they should see at the bottom a searching bar</li>
-<li>The user should be able to click on next to go to the next page of results</li>
-<li>New events should be displayed on the new page</li>
-<li>The user should be able to click on previous to get the previous page of results</li>
-<li>The previous page of events should be loaded for the user to see</li>
+<li>The user should be able to see a drop down box to select number of events</li>
+<li>The user should be able to click on the box to see the list of sizes</li>
+<li>The user should be able to select a size for the search</li>
+<li>The user should be able to click search after that</li>
+<li>The user should see their results up to the number they selected</li>
 </ul>
 
 <h2>User Story #7) As a user I should be able to sort events.</h2>
